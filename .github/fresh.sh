@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/dougbristor.github.io
 # Write fresh.json: the last-pushed date of every repo pinned in index.html.
 # The page reads this file from Pages instead of calling the GitHub API from each visitor's browser.
 # Needs: gh (with GH_TOKEN) and jq. Leaves fresh.json untouched when no date has changed.

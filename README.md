@@ -9,3 +9,5 @@ It is one static page (`index.html`) with a fixed list of pinned projects. Each 
 - Inspired by the project index at [snicker02.github.io](https://snicker02.github.io/) by Michael A Prostka. The code here is written fresh.
 
 MIT licence, see `LICENSE`.
+
+Doug Bristor, bristorbrot.org
