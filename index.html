@@ -99,10 +99,13 @@
 
 <script>
 // The pin list is the source of truth: a repo appears here only when it is listed. The API adds freshness, never new tiles.
-const SNAPSHOT_DATE = "2026-11-20";
+const SNAPSHOT_DATE = "2026-12-24";
 const GITHUB_USER = "dougbristor";
 const DOMAINS = ["Rendering", "Brotoid", "Voice", "Instruments", "Research"];
 const PINS = [
+  { repo: "jesusbrot", title: "Jesúsbrot", domain: "Rendering", status: "Working", pushed: "2026-12-24", licence: "MIT",
+    demo: "https://bristorbrot.org/bv/", alt: "The Jesúsbrot, the family's t = 2 member, seen along the real axis.",
+    text: "Alejandro Jesús Bermejo Valdés's family of fractal sets, BV(t), drawn in WebGL2. The Jesúsbrot is t = 2; the Bristorbrot set is t = 1." },
   { repo: "bristorbrot", title: "Bristorbrot", domain: "Rendering", status: "Working", pushed: "2026-11-20", licence: "MIT",
     demo: "https://dougbristor.github.io/bristorbrot/packs/brot_viewer/v3/",
     text: "3D and 4D Mandelbrot and Julia sets in an ordered hypercomplex algebra, raymarched in WebGL2. The demo is the v3 viewer." },
